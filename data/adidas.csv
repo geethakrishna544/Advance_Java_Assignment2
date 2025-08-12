@@ -1,0 +1,4 @@
+name,color,gender,size,price,rating,available
+Adidas Pro Tee,Green,F,M,900.0,4.8,true
+Adidas Sport Tee,Blue,M,L,600.0,3.8,true
+Adidas Graphic Tee,Black,F,S,550.0,4.1,false

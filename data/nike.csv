@@ -1,0 +1,4 @@
+name,color,gender,size,price,rating,available
+Nike Air Tee,Black,M,M,750.0,4.5,true
+Nike Sport Tee,White,F,L,500.0,4.0,true
+Nike Graphic Tee,Blue,M,S,800.0,3.5,false
